@@ -1,0 +1,404 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Epilogue", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  background: #fff;
+}
+header {
+  display: flex;
+  align-items: center;
+}
+nav a {
+  text-decoration: none;
+  color: hsl(0, 0%, 41%);
+  padding: 0 5px;
+}
+nav a:hover {
+  color: hsl(0, 0%, 8%);
+}
+nav {
+  display: flex;
+}
+.logo {
+  margin: 15px 20px;
+}
+.container {
+  padding: 0 15px;
+  margin-bottom: 10px;
+}
+.sign {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: absolute;
+  right: 10px;
+}
+.hero-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.sign button {
+  padding: 7px 13px;
+  background: transparent;
+  border: 1px solid hsl(0, 0%, 41%);
+  border-radius: 9px;
+  cursor: pointer;
+  color: hsl(0, 0%, 41%);
+}
+.sign .register:hover {
+  color: hsl(0, 0%, 8%);
+  border: 1px solid hsl(0, 0%, 8%);
+}
+.sign .login {
+  border: none;
+}
+.login:hover {
+  color: hsl(0, 0%, 8%);
+}
+.all {
+  display: flex;
+  justify-content: space-between;
+  width: 100vw;
+}
+article {
+  margin: 55px;
+  width: 60vw;
+}
+article h1 {
+  color: #222;
+  margin-top: 120px;
+  font-size: 75px;
+  z-index: 100;
+}
+article p {
+  margin-top: 10px;
+  font-size: 18px;
+  width: 45vw;
+  color: hsl(0, 0%, 41%);
+  line-height: 1.5rem;
+}
+article button {
+  background: hsl(0, 0%, 8%);
+  color: hsl(0, 0%, 98%);
+  padding: 10px;
+  border: none;
+  margin-top: 5%;
+  border-radius: 10px;
+  cursor: pointer;
+  padding: 13px 25px;
+}
+section {
+  width: 100vw;
+}
+section img {
+  margin: 20px 10px;
+}
+.pics img {
+  margin-top: 20px;
+  position: absolute;
+  right: 5%;
+}
+.container .arrow {
+  position: absolute;
+  margin: 0 5px;
+  cursor: pointer;
+}
+
+.pull {
+  top: 25px;
+  left: 317px;
+  margin: 10px;
+}
+.up {
+  top: 24px;
+  left: 210px;
+}
+.down,
+.push {
+  top: 24px;
+}
+.container .up {
+  display: none;
+  transition: 0.5 ease;
+}
+ .close .element{
+    background: #fff;
+  }
+  .close.active .element{
+    background: #fff;
+  }
+.container .up.active {
+  display: block;
+}
+.container .down.inactive {
+  display: none;
+}
+.container .pull {
+  display: none;
+  transition: 0.5 ease;
+}
+.container .pull.show {
+  display: block;
+}
+.container .push.eliminate {
+  display: none;
+}
+.secondpics {
+  display: none;
+}
+.hambuger {
+  display: none;
+}
+.sub {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  top: 40px;
+  background: #fff;
+  padding: 15px 3px;
+  border-radius: 10px;
+  z-index: 100;
+  box-shadow: 15px 2px 10px #e4e1e1, 3px 5px 10px #423e41;
+  transform: translateY(20px) scale(0);
+  transition: 0.5s ease;
+}
+.sub a {
+  display: flex;
+}
+.eat {
+  padding: 10px;
+}
+.eat.show,
+.com.show {
+  transform: translateY(0) scale(1);
+}
+.com {
+  left: 265px;
+  padding: 9px;
+}
+.com a {
+  padding: 3px 0;
+}
+span {
+  display: flex;
+  justify-content: center;
+  margin: 6px 0;
+  justify-content: space-around;
+}
+article button:hover {
+  background: hsl(0, 0%, 98%);
+  color: #000;
+  border: 1px solid hsl(0, 0%, 8%);
+}
+@media (max-width: 680px) {
+  nav {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    z-index: 100;
+    gap: 20px;
+    left: 5px;
+    top: 45px;
+    position: absolute;
+    width: 100%;
+  }
+  nav a {
+    color: hsl(0, 0%, 41%);
+    font-size: 20px;
+  }
+  .pics {
+    display: none;
+  }
+  .secondpics {
+    display: block;
+  }
+  .secondpics img {
+    width: 100vw;
+  }
+  .element.dark{
+    background: hsl(0, 0%, 41%);
+  }
+  .element{
+    background: hsl(0, 0%, 98%);
+    height: 100vh;
+    
+  }
+  .register {
+    width: 90%;
+  }
+  .eat.show,
+  .com.show {
+    display: block;
+    transition: none;
+  }
+  .eat {
+    display: none;
+    height: 150px;
+  }
+  .eat.show{
+    display: flex;
+    justify-content: space-around;
+    padding:6px 0;
+    position: relative;
+  }
+  .com {
+    display: none;
+  }
+  .secondpics img {
+    width: 100%;
+    position: absolute;
+    inset: 0;
+    height: auto;
+    top: 35px;
+    display: flex;
+    margin: 0 auto;
+  }
+  .eat a{
+    padding: 3px 0;
+  }
+
+  article {
+    display: flex;
+    flex-direction: column;
+    width: 100vw;
+    justify-content: center;
+    margin: 50% 0;
+    align-items: center;
+    margin-bottom: 0;
+  }
+  article h1 {
+    font-size: 40px;
+    z-index: 0;
+  }
+  .arrow {
+    position: relative;
+    top: 10px;
+  }
+  article p {
+    width: 100%;
+    padding: 0 10px;
+    text-align: center;
+  }
+  article button {
+    width: 130px;
+  }
+  .sub {
+    box-shadow: none;
+    background: none;
+    position: relative;
+  }
+  .com {
+    top: -10px;
+    height: 85px;
+    left: 25px;
+  }
+  .com a{
+    padding: 6px 0;
+  }
+  .eat {
+    top: -35px;
+    height: 110px;
+    left: 45px;
+  }
+  .up.active,
+  .down {
+    left: 110px;
+  }
+  .pull.show{
+    left: 95px;
+    top: -10px;
+    position: relative;
+  }
+  .push{
+    left: 110px;
+
+  }
+  span{
+    position: relative;
+    width: fit-content;
+  }
+ .container,
+ .arrow{
+  position: relative;
+ }
+
+  section {
+    width: 100vw;
+    text-align: center;
+  }
+  section img {
+    margin: 1.5px;
+  }
+  .hambuger {
+    display: block;
+  }
+  .icon {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    cursor: pointer;
+    z-index: 100;
+  }
+  .close {
+    display: none;
+    bottom: 20px;
+  }
+  .close.active {
+    display: block;
+  }
+  .open.inactive {
+    display: none;
+  }
+  .sign {
+    width: 100%;
+    z-index: 100;
+    flex-direction: column;
+    right: 0;
+    position: relative;
+  
+  }
+  .sign button{
+    font-size: 18px;
+  }
+  .close .element{
+    background: #fff;
+  }
+  .close.active .element{
+    background: #423e41;
+  }
+
+  .hero-container {
+    background: #fff;
+    width: 250px;
+    min-height: 100vh;
+    position: absolute;
+    right: 0;
+    top: 0;
+    z-index: 100;
+  }
+  .hero-container.slide {
+    transition: 0.5 ease;
+    transform: translateX(0) scale(1);
+  }
+  .hero-container {
+    transform: translateX(0px) scale(0);
+  }
+}
+@media (min-width: 1240px) {
+  article h1 {
+    font-size: 100px;
+    width: 800px;
+  }
+}
+@media (max-width: 450px) {
+  article {
+    top: 45px;
+  }
+}
