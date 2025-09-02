@@ -113,12 +113,12 @@ section img {
 
 .pull {
   top: 25px;
-  left: 317px;
+  left: 340px;
   margin: 10px;
 }
-.up {
+.up.active {
   top: 24px;
-  left: 210px;
+  left: 225px;
 }
 .down,
 .push {
