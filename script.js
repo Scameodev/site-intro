@@ -60,5 +60,12 @@ document.addEventListener('click',()=>{
     closeIcon.classList.remove('active')
     openIcon.classList.remove('inactive')
     bodyElement.classList.remove('dark')
+    features.classList.remove('show')
+    company.classList.remove('show')
+    arrowup.classList.remove('active');
+    arrowdown.classList.remove('inactive');
+    contactup.classList.remove('show');
+    contactdown.classList.remove('eliminate')
+
 });
 
