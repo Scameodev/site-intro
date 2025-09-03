@@ -247,9 +247,9 @@ article button:hover {
   }
   .eat {
     display: none;
-    height: 150px;
   }
   .eat.show {
+    height: 130px;
     display: flex;
     justify-content: space-around;
     padding: 6px 0;
@@ -317,8 +317,9 @@ article button:hover {
   }
   .eat {
     top: -35px;
-    height: 120px;
+    margin-bottom: 0;
     left: 45px;
+    margin-top: 20px;
   }
   .eat a {
     font-size: 18px;

@@ -39,15 +39,13 @@ contactdown.addEventListener('click',(e)=>{
     company.classList.add('show')
 })
 
-closeIcon.addEventListener('click',(e)=>{
-    e.stopPropagation();
+closeIcon.addEventListener('click',()=>{
     closeIcon.classList.remove('active')
     openIcon.classList.remove('inactive')
     heroCOntainer.classList.remove('slide')
     bodyElement.classList.remove('dark')
 } )
-openIcon.addEventListener('click',(e)=>{
-    e.stopPropagation();
+openIcon.addEventListener('click',()=>{
     closeIcon.classList.add('active')
     openIcon.classList.add('inactive')
     heroCOntainer.classList.add('slide')
@@ -55,17 +53,4 @@ openIcon.addEventListener('click',(e)=>{
     
 } )
 
-document.addEventListener('click',()=>{
-    heroCOntainer.classList.remove('slide')
-    closeIcon.classList.remove('active')
-    openIcon.classList.remove('inactive')
-    bodyElement.classList.remove('dark')
-    features.classList.remove('show')
-    company.classList.remove('show')
-    arrowup.classList.remove('active');
-    arrowdown.classList.remove('inactive');
-    contactup.classList.remove('show');
-    contactdown.classList.remove('eliminate')
-
-});
 
